@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Khadi Technologies & Apps - Flutter App Developer creating modern, beautiful and user-friendly mobile applications.">
+<meta name="theme-color" content="#38BDF8">
+<title>Khadi Technologies & Apps | Flutter Developer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F0F9FF;
+    color: #172554;
+    line-height: 1.7;
+}
+
+header {
+    background: #FFFFFF;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 15px rgba(23,37,84,0.08);
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #2563EB;
+}
+
+nav a {
+    text-decoration: none;
+    color: #172554;
+    margin-left: 22px;
+    font-weight: 600;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg,#38BDF8,#2563EB,#9333EA);
+    color: white;
+}
+
+.hero .emoji {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(30px,5vw,52px);
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: white;
+    color: #2563EB;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #2563EB;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    padding: 28px 22px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(23,37,84,0.07);
+    border-bottom: 4px solid #38BDF8;
+}
+
+.card .icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: #2563EB;
+    margin-bottom: 10px;
+}
+
+.project {
+    background: linear-gradient(135deg,#DBEAFE,#EDE9FE);
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 750px;
+    margin: 30px auto 0;
+    text-align: center;
+}
+
+.project h3 {
+    font-size: 25px;
+    color: #2563EB;
+    margin-bottom: 12px;
+}
+
+.contact {
+    text-align: center;
+    background: #172554;
+    color: white;
+}
+
+.contact .section-title {
+    color: #7DD3FC;
+}
+
+.contact a {
+    color: #7DD3FC;
+    font-weight: bold;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    background: #0F172A;
+    color: white;
+    padding: 22px;
+    font-size: 14px;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 48px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🐬 Khadi Technologies & Apps</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div class="emoji">🐬</div>
+    <h1>Khadi Technologies & Apps</h1>
+    <h2>Flutter App Developer</h2>
+    <p>
+        Creating beautiful, innovative and user-friendly
+        mobile applications that turn creative ideas
+        into meaningful digital experiences.
+    </p>
+    <a class="button" href="#contact">Get In Touch</a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            Welcome to Khadi Technologies & Apps!
+        </p>
+        <p>
+            I am a passionate Flutter App Developer
+            interested in building modern, attractive
+            and functional mobile applications.
+            I enjoy transforming ideas into digital
+            products that make everyday tasks easier.
+        </p>
+        <p>
+            My focus is on clean design, smooth
+            performance, user-friendly interfaces
+            and continuous learning.
+        </p>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title">What I Do</h2>
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📱</div>
+            <h3>Flutter Development</h3>
+            <p>
+                Modern cross-platform mobile
+                applications using Flutter and Dart.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎨</div>
+            <h3>UI & UX Design</h3>
+            <p>
+                Attractive, clean and user-friendly
+                mobile application interfaces.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>App Solutions</h3>
+            <p>
+                Creative digital solutions designed
+                to solve everyday problems.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="project">
+        <h3>🐬 Easy Split</h3>
+        <p>
+            Easy Split is a simple and colorful
+            bill-splitting mobile application.
+            It helps friends and groups divide
+            shared expenses and calculate
+            individual payments easily.
+        </p>
+        <p style="margin-top:15px;">
+            <strong>More innovative applications coming soon!</strong>
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">My Mission & Vision</h2>
+    <div class="about">
+        <p>
+            My mission is to create useful and
+            reliable mobile applications that
+            provide simple and enjoyable experiences.
+        </p>
+        <br>
+        <p>
+            My vision is to continuously grow as
+            a developer, explore new technologies
+            and build innovative digital products
+            under Khadi Technologies & Apps.
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>
+        Have a project idea or want to get in touch?
+        I would love to hear from you.
+    </p>
+    <p style="margin-top:20px;">
+        Email:
+        <a href="mailto:khadijabibi.app@gmail.com">
+            khadijabibi.app@gmail.com
+        </a>
+    </p>
+    <p style="margin-top:15px;">
+        GitHub:
+        <a href="https://github.com/khadijabibi-app"
+           target="_blank" rel="noopener noreferrer">
+            github.com/khadijabibi-app
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Khadi Technologies & Apps. All Rights Reserved.</p>
+    <p>Innovate • Create • Inspire 🐬</p>
+</footer>
+
+</body>
+</html>
